@@ -1,11 +1,11 @@
 # Chume Labs 👟
 
-Loja de tênis premium. Migrado do Base44 para MongoDB + Express + JWT.
+Loja de tênis premium. Principais coisas utilizadas:  MongoDB + Express + JWT, e react pra estilização.
 
 ## Pré-requisitos
 
-- Node.js 18+
-- MongoDB (local ou Atlas)
+- Node.js
+- MongoDB (local ou Atlas, no caso neste projeto é ATLAS)
 
 ## Setup rápido
 
