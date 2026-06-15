@@ -1,0 +1,39 @@
+{
+  "name": "Review",
+  "type": "object",
+  "properties": {
+    "product_id": {
+      "type": "string",
+      "description": "ID of the product being reviewed"
+    },
+    "user_name": {
+      "type": "string",
+      "description": "Name of the reviewer"
+    },
+    "user_avatar": {
+      "type": "string",
+      "description": "Avatar URL of the reviewer"
+    },
+    "rating": {
+      "type": "number",
+      "description": "Rating 1-5"
+    },
+    "comment": {
+      "type": "string",
+      "description": "Review text"
+    },
+    "user_role_tag": {
+      "type": "string",
+      "description": "Role tag label (CEO, Dev, etc)"
+    },
+    "user_role_color": {
+      "type": "string",
+      "description": "Tailwind classes for the tag color"
+    }
+  },
+  "required": [
+    "product_id",
+    "rating",
+    "comment"
+  ]
+}

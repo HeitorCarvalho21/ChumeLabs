@@ -1,0 +1,91 @@
+{
+  "name": "Product",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Product name"
+    },
+    "brand": {
+      "type": "string",
+      "description": "Brand name"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "esportivos",
+        "estilosos"
+      ],
+      "description": "Product category"
+    },
+    "price": {
+      "type": "number",
+      "description": "Original price"
+    },
+    "discount_percent": {
+      "type": "number",
+      "description": "Discount percentage"
+    },
+    "rating": {
+      "type": "number",
+      "description": "Average rating 1-5"
+    },
+    "review_count": {
+      "type": "number",
+      "description": "Number of reviews"
+    },
+    "sizes": {
+      "type": "array",
+      "items": {
+        "type": "number"
+      },
+      "description": "Available sizes"
+    },
+    "stock_by_size": {
+      "type": "object",
+      "description": "Stock per size, e.g. {\"38\": 3, \"40\": 0, \"42\": 5}"
+    },
+    "image_url": {
+      "type": "string",
+      "description": "Main product image URL"
+    },
+    "gallery": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Gallery image URLs"
+    },
+    "description": {
+      "type": "string",
+      "description": "Product description"
+    },
+    "fit_score": {
+      "type": "string",
+      "enum": [
+        "true_to_size",
+        "runs_small",
+        "runs_large"
+      ],
+      "description": "Fit recommendation"
+    },
+    "featured": {
+      "type": "boolean",
+      "description": "Featured product shown first",
+      "default": false
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Search tags for the product"
+    }
+  },
+  "required": [
+    "name",
+    "brand",
+    "category",
+    "price"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Collaborator",
+  "type": "object",
+  "properties": {
+    "user_id": {
+      "type": "string",
+      "description": "User ID of the collaborator"
+    },
+    "email": {
+      "type": "string",
+      "description": "Email of the collaborator"
+    },
+    "tag": {
+      "type": "string",
+      "enum": [
+        "dev",
+        "ecommerce"
+      ],
+      "description": "Collaborator tag/role"
+    }
+  },
+  "required": [
+    "user_id",
+    "email",
+    "tag"
+  ]
+}

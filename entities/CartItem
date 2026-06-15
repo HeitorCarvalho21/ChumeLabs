@@ -1,0 +1,37 @@
+{
+  "name": "CartItem",
+  "type": "object",
+  "properties": {
+    "product_id": {
+      "type": "string",
+      "description": "Product ID"
+    },
+    "product_name": {
+      "type": "string",
+      "description": "Product name"
+    },
+    "product_image": {
+      "type": "string",
+      "description": "Product image URL"
+    },
+    "price": {
+      "type": "number",
+      "description": "Price per unit (after discount)"
+    },
+    "size": {
+      "type": "number",
+      "description": "Selected size"
+    },
+    "quantity": {
+      "type": "number",
+      "description": "Quantity"
+    }
+  },
+  "required": [
+    "product_id",
+    "product_name",
+    "price",
+    "size",
+    "quantity"
+  ]
+}
